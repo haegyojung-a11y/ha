@@ -1,0 +1,13 @@
+# Oracle AWR Analyzer - Python Dependencies
+#
+# Core Oracle driver (thin mode - no Oracle client required)
+oracledb>=1.4.0
+
+# Optional: cx_Oracle fallback (requires Oracle Instant Client)
+# cx_Oracle>=8.3.0
+
+# Optional: YAML config file support
+PyYAML>=6.0
+
+# Build standalone executable (development/packaging only)
+pyinstaller>=5.13.0

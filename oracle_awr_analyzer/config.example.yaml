@@ -1,0 +1,24 @@
+# Oracle AWR Analyzer - Example Configuration File
+# Copy this file to config.yaml and edit as needed.
+# Usage: python main.py --config config.yaml
+
+# ── Connection ──────────────────────────────────────────────────────
+host:         localhost         # DB server hostname or IP
+port:         1521              # Listener port
+service_name: ORCL              # Service name or SID
+username:     system            # DB user (needs SELECT on DBA_HIST_*)
+password:                       # Leave blank to prompt at runtime
+sysdba:       false             # true to connect AS SYSDBA
+
+# ── Snapshot ────────────────────────────────────────────────────────
+# begin_snap and end_snap are optional; if omitted, the tool prompts
+# interactively.
+# begin_snap: 100
+# end_snap:   110
+instance:     1                 # RAC instance number (1 for single instance)
+# dbid:                         # Auto-detected if blank
+
+# ── Output ──────────────────────────────────────────────────────────
+format:       both              # text | html | both
+output_dir:   ./reports         # Directory for generated reports
+days:         7                 # Snapshot history days shown in list
